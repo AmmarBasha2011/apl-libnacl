@@ -1,20 +1,20 @@
 {
-  "name": "libnacl",
-  "package": "libnacl",
-  "version": "1.0.0",
-  "title": "مكتبة libnacl — مكتبة libnacl للغة APL للغة APL",
-  "description": "مكتبة libnacl للغة APL. كلمات عربية للغة APL تلف حزمة libnacl.",
-  "entry": "libnacl_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "libnacl"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "libnacl"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-libnacl"
+ "name": "libnacl",
+ "package": "libnacl",
+ "version": "1.0.0",
+ "title": "مكتبة libnacl للغة APL",
+ "description": "مكتبة libnacl للغة APL. كلمات عربية للغة APL تلف حزمة libnacl.",
+ "entry": "libnacl_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "libnacl"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "libnacl"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-libnacl"
 }
