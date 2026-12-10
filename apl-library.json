@@ -3,7 +3,7 @@
  "package": "libnacl",
  "version": "1.0.0",
  "title": "مكتبة libnacl للغة APL",
- "description": "مكتبة libnacl للغة APL. كلمات عربية للغة APL تلف حزمة libnacl.",
+ "description": "تشفير المفاتيح بـ libsodium بأسماء عربية: حفظ المفاتيح وتسلسلها.",
  "entry": "libnacl_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
